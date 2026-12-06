@@ -9,12 +9,12 @@ from xml.sax.saxutils import escape
 
 NAME = "RAVI RANJAN"
 HANDLE = "@raviranjan6020"
-TAGLINE = "Kubernetes platforms, GPU infrastructure and LLM serving."
+TAGLINE = "Multi-cluster Kubernetes, GPU infrastructure and LLM serving."
 ROLES = "CKA  ·  OCM MEMBER  ·  KUBERNETES  ·  BENGALURU"
 FACTS = [
-    ("FOCUS", ["Kubernetes platforms", "GPU infrastructure", "LLM serving"]),
+    ("FOCUS", ["Multi-cluster (OCM)", "GPU infrastructure", "LLM serving"]),
     ("CURRENTLY", ["KServe, vLLM and llm-d", "KubeVirt and GPU passthrough", "OpenBao and KMS"]),
-    ("OPEN SOURCE", ["open-cluster-management", "clusteradm", "kubernetes-sigs"]),
+    ("OPEN SOURCE", ["open-cluster-management", "Argo CD agent addon", "sig-multicluster"]),
 ]
 
 STACK = [

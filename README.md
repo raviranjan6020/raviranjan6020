@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <img src="./assets/header-light.svg" alt="Ravi Ranjan. Kubernetes platforms, GPU infrastructure and LLM serving. CKA. Open Cluster Management member. Bengaluru." width="100%" />
+  <img src="./assets/header-light.svg" alt="Ravi Ranjan. Multi-cluster Kubernetes, GPU infrastructure and LLM serving. CKA. Open Cluster Management member. Bengaluru." width="100%" />
 </picture>
 <br><br>
 <picture>
@@ -10,7 +10,7 @@
 
 ### Selected contributions
 
-Member of the [Open Cluster Management](https://github.com/open-cluster-management-io) (CNCF) GitHub org.
+Multi-cluster work in [Open Cluster Management](https://github.com/open-cluster-management-io) (CNCF), the [Argo CD agent addon](https://github.com/open-cluster-management-io/argocd-pull-integration), and [sig-multicluster](https://github.com/kubernetes-sigs/cluster-inventory-api) (`cluster-inventory-api`).
 
 | Project | Contribution | Status |
 |---|---|---|
