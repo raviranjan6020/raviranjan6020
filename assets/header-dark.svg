@@ -13,9 +13,9 @@
 <text x="56" y="386" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">LLM serving</text>
 <line x1="401" y1="274" x2="401" y2="386" stroke="#30363d" stroke-dasharray="3 4"/>
 <text x="419" y="292" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="2" fill="#4493f8">CURRENTLY</text>
-<text x="419" y="326" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">Software Engineer at Nava</text>
-<text x="419" y="356" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">KServe, vLLM and llm-d</text>
-<text x="419" y="386" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">KubeVirt and GPU passthrough</text>
+<text x="419" y="326" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">KServe, vLLM and llm-d</text>
+<text x="419" y="356" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">KubeVirt and GPU passthrough</text>
+<text x="419" y="386" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">OpenBao and KMS</text>
 <line x1="763" y1="274" x2="763" y2="386" stroke="#30363d" stroke-dasharray="3 4"/>
 <text x="781" y="292" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="2" fill="#4493f8">OPEN SOURCE</text>
 <text x="781" y="326" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">open-cluster-management</text>

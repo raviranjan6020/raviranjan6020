@@ -13,7 +13,7 @@ TAGLINE = "Kubernetes platforms, GPU infrastructure and LLM serving."
 ROLES = "CKA  ·  OCM MEMBER  ·  KUBERNETES  ·  BENGALURU"
 FACTS = [
     ("FOCUS", ["Kubernetes platforms", "GPU infrastructure", "LLM serving"]),
-    ("CURRENTLY", ["Software Engineer at Nava", "KServe, vLLM and llm-d", "KubeVirt and GPU passthrough"]),
+    ("CURRENTLY", ["KServe, vLLM and llm-d", "KubeVirt and GPU passthrough", "OpenBao and KMS"]),
     ("OPEN SOURCE", ["open-cluster-management", "clusteradm", "kubernetes-sigs"]),
 ]
 

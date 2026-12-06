@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <img src="./assets/header-light.svg" alt="Ravi Ranjan. Kubernetes platforms, GPU infrastructure and LLM serving. CKA. Open Cluster Management member. Software Engineer at Nava, Bengaluru." width="100%" />
+  <img src="./assets/header-light.svg" alt="Ravi Ranjan. Kubernetes platforms, GPU infrastructure and LLM serving. CKA. Open Cluster Management member. Bengaluru." width="100%" />
 </picture>
 <br><br>
 <picture>
