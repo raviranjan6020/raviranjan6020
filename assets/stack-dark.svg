@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="638" viewBox="0 0 1200 638" role="img" aria-label="Tech stack: Languages: Go, Python, Bash; Kubernetes: Kubernetes, OpenShift / OKD, KubeVirt, K3s, Helm; Multi-Cluster: Open Cluster Management, Rancher, RKE2; Delivery &amp; Automation: Argo CD, Tekton, GitHub Actions, Terraform, Ansible, Kubespray; Gpu: NVIDIA GPU Operator, DRA, KAI Scheduler, GPU passthrough, DCGM; Cloud: AWS, GCP; Security &amp; Access: OpenBao, KMS, OIDC, Teleport; Observability: Prometheus, Grafana, Loki, VictoriaMetrics, OpenTelemetry">
-<rect x="0.5" y="0.5" width="1199" height="637" rx="10" fill="#161b22" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="702" viewBox="0 0 1200 702" role="img" aria-label="Tech stack: Languages: Go, Python, Bash; Kubernetes: Kubernetes, OpenShift / OKD, KubeVirt, K3s, Helm; Multi-Cluster: Open Cluster Management, Rancher, RKE2; Delivery &amp; Automation: Argo CD, Tekton, GitHub Actions, Terraform, Ansible, Kubespray; Gpu: NVIDIA GPU Operator, DRA, KAI Scheduler, GPU passthrough, DCGM; Llm Serving: KServe, vLLM, SGLang, llm-d, Envoy AI Gateway; Cloud: AWS, GCP; Security &amp; Access: OpenBao, KMS, OIDC, Teleport; Observability: Prometheus, Grafana, Loki, VictoriaMetrics, OpenTelemetry">
+<rect x="0.5" y="0.5" width="1199" height="701" rx="10" fill="#161b22" stroke="#30363d"/>
 <text x="56" y="50" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="2" fill="#4493f8">FIG_001 / STACK</text>
 <line x1="56" y1="68" x2="1144" y2="68" stroke="#30363d"/>
 <text x="56" y="131" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="2" fill="#9198a1">LANGUAGES</text>
@@ -56,31 +56,43 @@
 <rect x="1037" y="360" width="70" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
 <text x="1049" y="388" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">DCGM</text>
 <line x1="56" y1="413" x2="1144" y2="413" stroke="#30363d" stroke-dasharray="3 4"/>
-<text x="56" y="451" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="2" fill="#9198a1">CLOUD</text>
-<rect x="331" y="424" width="58" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
-<text x="343" y="452" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">AWS</text>
-<rect x="399" y="424" width="58" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
-<text x="411" y="452" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">GCP</text>
+<text x="56" y="451" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="2" fill="#9198a1">LLM SERVING</text>
+<rect x="331" y="424" width="92" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="343" y="452" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">KServe</text>
+<rect x="433" y="424" width="70" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="445" y="452" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">vLLM</text>
+<rect x="513" y="424" width="92" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="525" y="452" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">SGLang</text>
+<rect x="615" y="424" width="81" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="627" y="452" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">llm-d</text>
+<rect x="706" y="424" width="206" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="718" y="452" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">Envoy AI Gateway</text>
 <line x1="56" y1="477" x2="1144" y2="477" stroke="#30363d" stroke-dasharray="3 4"/>
-<text x="56" y="515" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="2" fill="#9198a1">SECURITY &amp; ACCESS</text>
-<rect x="331" y="488" width="104" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
-<text x="343" y="516" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">OpenBao</text>
-<rect x="445" y="488" width="58" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
-<text x="457" y="516" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">KMS</text>
-<rect x="513" y="488" width="70" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
-<text x="525" y="516" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">OIDC</text>
-<rect x="593" y="488" width="115" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
-<text x="605" y="516" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">Teleport</text>
+<text x="56" y="515" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="2" fill="#9198a1">CLOUD</text>
+<rect x="331" y="488" width="58" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="343" y="516" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">AWS</text>
+<rect x="399" y="488" width="58" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="411" y="516" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">GCP</text>
 <line x1="56" y1="541" x2="1144" y2="541" stroke="#30363d" stroke-dasharray="3 4"/>
-<text x="56" y="579" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="2" fill="#9198a1">OBSERVABILITY</text>
-<rect x="331" y="552" width="138" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
-<text x="343" y="580" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">Prometheus</text>
-<rect x="479" y="552" width="104" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
-<text x="491" y="580" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">Grafana</text>
-<rect x="593" y="552" width="70" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
-<text x="605" y="580" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">Loki</text>
-<rect x="672" y="552" width="195" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
-<text x="684" y="580" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">VictoriaMetrics</text>
-<rect x="877" y="552" width="172" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
-<text x="889" y="580" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">OpenTelemetry</text>
+<text x="56" y="579" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="2" fill="#9198a1">SECURITY &amp; ACCESS</text>
+<rect x="331" y="552" width="104" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="343" y="580" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">OpenBao</text>
+<rect x="445" y="552" width="58" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="457" y="580" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">KMS</text>
+<rect x="513" y="552" width="70" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="525" y="580" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">OIDC</text>
+<rect x="593" y="552" width="115" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="605" y="580" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">Teleport</text>
+<line x1="56" y1="605" x2="1144" y2="605" stroke="#30363d" stroke-dasharray="3 4"/>
+<text x="56" y="643" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="2" fill="#9198a1">OBSERVABILITY</text>
+<rect x="331" y="616" width="138" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="343" y="644" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">Prometheus</text>
+<rect x="479" y="616" width="104" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="491" y="644" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">Grafana</text>
+<rect x="593" y="616" width="70" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="605" y="644" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">Loki</text>
+<rect x="672" y="616" width="195" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="684" y="644" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">VictoriaMetrics</text>
+<rect x="877" y="616" width="172" height="42" rx="4" fill="none" stroke="#4493f8" stroke-opacity="0.55"/>
+<text x="889" y="644" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#4493f8">OpenTelemetry</text>
 </svg>
