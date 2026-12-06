@@ -9,12 +9,12 @@ from xml.sax.saxutils import escape
 
 NAME = "RAVI RANJAN"
 HANDLE = "@raviranjan6020"
-TAGLINE = "Cloud / Platform Engineer building Kubernetes platforms, cloud infrastructure and GPU systems."
-ROLES = "CKA  ·  KUBERNETES CONTRIBUTOR  ·  OPEN CLUSTER MANAGEMENT (CNCF)  ·  BENGALURU"
+TAGLINE = "Multi-cluster Kubernetes, GPU infrastructure and LLM serving."
+ROLES = "CKA  ·  OCM MEMBER  ·  KUBERNETES  ·  BENGALURU"
 FACTS = [
-    ("FOCUS", ["Kubernetes platforms", "Multi-cluster and GitOps", "GPUs on Kubernetes"]),
-    ("CURRENTLY", ["Software Engineer at Nava", "KubeVirt, GPU passthrough", "OpenBao secrets and KMS"]),
-    ("OPEN SOURCE", ["kubernetes", "kubernetes-sigs", "open-cluster-management-io"]),
+    ("FOCUS", ["Multi-cluster Kubernetes", "GPU infrastructure", "LLM serving"]),
+    ("CURRENTLY", ["KServe, vLLM and llm-d", "KubeVirt and GPU passthrough", "OpenBao and KMS"]),
+    ("OPEN SOURCE", ["open-cluster-management", "argocd-agent", "sig-multicluster"]),
 ]
 
 STACK = [
@@ -23,6 +23,7 @@ STACK = [
     ("MULTI-CLUSTER", ["Open Cluster Management", "Rancher", "RKE2"]),
     ("DELIVERY & AUTOMATION", ["Argo CD", "Tekton", "GitHub Actions", "Terraform", "Ansible", "Kubespray"]),
     ("GPU", ["NVIDIA GPU Operator", "DRA", "KAI Scheduler", "GPU passthrough", "DCGM"]),
+    ("LLM SERVING", ["KServe", "vLLM", "SGLang", "llm-d", "Envoy AI Gateway"]),
     ("CLOUD", ["AWS", "GCP"]),
     ("SECURITY & ACCESS", ["OpenBao", "KMS", "OIDC", "Teleport"]),
     ("OBSERVABILITY", ["Prometheus", "Grafana", "Loki", "VictoriaMetrics", "OpenTelemetry"]),
