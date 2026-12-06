@@ -14,7 +14,7 @@ ROLES = "CKA  ·  OCM MEMBER  ·  KUBERNETES  ·  BENGALURU"
 FACTS = [
     ("FOCUS", ["Multi-cluster (OCM)", "GPU infrastructure", "LLM serving"]),
     ("CURRENTLY", ["KServe, vLLM and llm-d", "KubeVirt and GPU passthrough", "OpenBao and KMS"]),
-    ("OPEN SOURCE", ["open-cluster-management", "Argo CD agent addon", "sig-multicluster"]),
+    ("OPEN SOURCE", ["open-cluster-management", "argocd-agent", "sig-multicluster"]),
 ]
 
 STACK = [

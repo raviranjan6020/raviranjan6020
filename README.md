@@ -10,13 +10,14 @@
 
 ### Selected contributions
 
-Multi-cluster work in [Open Cluster Management](https://github.com/open-cluster-management-io) (CNCF), the [Argo CD agent addon](https://github.com/open-cluster-management-io/argocd-pull-integration), and [sig-multicluster](https://github.com/kubernetes-sigs/cluster-inventory-api) (`cluster-inventory-api`).
+Multi-cluster work in [Open Cluster Management](https://github.com/open-cluster-management-io) (CNCF), [argocd-agent](https://github.com/argoproj-labs/argocd-agent), and [sig-multicluster](https://github.com/kubernetes-sigs/cluster-inventory-api) (`cluster-inventory-api`).
 
 | Project | Contribution | Status |
 |---|---|---|
 | [ocm](https://github.com/open-cluster-management-io/ocm) | Shortened e2e CI from about 50 minutes to 33: build images once ([#1740](https://github.com/open-cluster-management-io/ocm/pull/1740)), one failure summary ([#1764](https://github.com/open-cluster-management-io/ocm/pull/1764)), shard the jobs ([#1795](https://github.com/open-cluster-management-io/ocm/pull/1795)) | Merged |
 | [clusteradm](https://github.com/open-cluster-management-io/clusteradm) | Install the CRDs chart before the addon · [#589](https://github.com/open-cluster-management-io/clusteradm/pull/589) | Merged |
 | [helm-charts](https://github.com/open-cluster-management-io/helm-charts) | Upgrade and downgrade CI test for the CNCF incubation review · [#28](https://github.com/open-cluster-management-io/helm-charts/pull/28) | Merged |
+| [argocd-agent](https://github.com/argoproj-labs/argocd-agent) | Bind session tokens to the authenticated mTLS identity · [#1260](https://github.com/argoproj-labs/argocd-agent/issues/1260) | Proposed |
 | [argocd-pull-integration](https://github.com/open-cluster-management-io/argocd-pull-integration) | Separate CRDs chart so the addon installs on any Helm version · [#251](https://github.com/open-cluster-management-io/argocd-pull-integration/pull/251) | Merged |
 | [ocm](https://github.com/open-cluster-management-io/ocm) | Report apply failures as `NotAsExpected` in ManifestWorkReplicaSet · [#1703](https://github.com/open-cluster-management-io/ocm/pull/1703) | Merged |
 | [ocm](https://github.com/open-cluster-management-io/ocm) | Give `latest` images a real version instead of `v0.0.0-unknown` · [#1753](https://github.com/open-cluster-management-io/ocm/pull/1753) | Merged |

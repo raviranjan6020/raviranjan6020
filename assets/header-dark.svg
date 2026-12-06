@@ -19,7 +19,7 @@
 <line x1="763" y1="274" x2="763" y2="386" stroke="#30363d" stroke-dasharray="3 4"/>
 <text x="781" y="292" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="2" fill="#4493f8">OPEN SOURCE</text>
 <text x="781" y="326" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">open-cluster-management</text>
-<text x="781" y="356" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">Argo CD agent addon</text>
+<text x="781" y="356" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">argocd-agent</text>
 <text x="781" y="386" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">sig-multicluster</text>
 <rect x="56" y="410" width="1088" height="4" rx="2" fill="#4493f8"/>
 </svg>
