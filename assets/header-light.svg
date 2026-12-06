@@ -8,7 +8,7 @@
 <text x="56" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="1.5" fill="#59636e">CKA  ·  OCM MEMBER  ·  KUBERNETES  ·  BENGALURU</text>
 <line x1="56" y1="254" x2="1144" y2="254" stroke="#d0d7de"/>
 <text x="56" y="292" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="2" fill="#0969da">FOCUS</text>
-<text x="56" y="326" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#1f2328">Multi-cluster (OCM)</text>
+<text x="56" y="326" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#1f2328">Multi-cluster Kubernetes</text>
 <text x="56" y="356" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#1f2328">GPU infrastructure</text>
 <text x="56" y="386" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#1f2328">LLM serving</text>
 <line x1="401" y1="274" x2="401" y2="386" stroke="#d0d7de" stroke-dasharray="3 4"/>

@@ -12,7 +12,7 @@ HANDLE = "@raviranjan6020"
 TAGLINE = "Multi-cluster Kubernetes, GPU infrastructure and LLM serving."
 ROLES = "CKA  ·  OCM MEMBER  ·  KUBERNETES  ·  BENGALURU"
 FACTS = [
-    ("FOCUS", ["Multi-cluster (OCM)", "GPU infrastructure", "LLM serving"]),
+    ("FOCUS", ["Multi-cluster Kubernetes", "GPU infrastructure", "LLM serving"]),
     ("CURRENTLY", ["KServe, vLLM and llm-d", "KubeVirt and GPU passthrough", "OpenBao and KMS"]),
     ("OPEN SOURCE", ["open-cluster-management", "argocd-agent", "sig-multicluster"]),
 ]
